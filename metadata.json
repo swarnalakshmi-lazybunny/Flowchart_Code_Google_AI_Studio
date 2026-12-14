@@ -1,0 +1,6 @@
+{
+  "name": "Notebook Flowchart & Logic Gate Scanner",
+  "description": "Scan hand-drawn flowcharts into commented C code and digital logic circuits into simplified Boolean expressions and Markdown truth tables.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
